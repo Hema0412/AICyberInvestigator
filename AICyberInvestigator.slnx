@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AICyberInvestigator.Api/AICyberInvestigator.Api.csproj" />
+  <Project Path="AICyberInvestigator.Application/AICyberInvestigator.Application.csproj" />
+  <Project Path="AICyberInvestigator.Infrastructure/AICyberInvestigator.Infrastructure.csproj" />
+  <Project Path="AICyberInvestigator.UnitTests/AICyberInvestigator.UnitTests.csproj" />
+  <Project Path="AICyberInvestigator.Worker/AICyberInvestigator.Worker.csproj" />
+  <Project Path="ICyberInvestigator.Domain/AICyberInvestigator.Domain.csproj" />
+</Solution>
